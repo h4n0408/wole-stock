@@ -1,0 +1,23 @@
+# Dependencies & build outputs
+node_modules/
+dist/
+release/
+
+# Local user data & encrypted credentials (NEVER commit!)
+data/
+secrets.bin
+workspace.json
+workspace.json.bak
+encryption-profile.json
+Local State
+runtime-*/
+
+# Environment, logs, archives & OS junk
+.env
+.env.*
+*.log
+*.zip
+tmp/
+work/
+.DS_Store
+Thumbs.db
